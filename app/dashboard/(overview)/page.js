@@ -12,22 +12,7 @@
 export default async function Page() {
   return (
     <main>
-      <h1>
-        Dashboard
-      </h1>
-      <div>
-        <Suspense fallback={<CardsSkeleton />}>
-          <CardWrapper />
-        </Suspense>
-      </div>
-      <div>
-        <Suspense fallback={<RevenueChartSkeleton />}>
-          <RevenueChart />
-        </Suspense>
-        <Suspense fallback={<LatestInvoicesSkeleton />}>
-          <LatestInvoices />
-        </Suspense>
-      </div>
+      <h1>Dashboard</h1>
     </main>
   );
 }
