@@ -1,7 +1,7 @@
 import Image from "next/image";
 import styles from "@/app/page.module.css";
 
-export default function Home() {
+export default function Page() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
