@@ -41,8 +41,8 @@ export default function Home() {
           </a>
           <a
             className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
+            href="./competency-framework"
+            target="_self"
             rel="noopener noreferrer"
           >
             Learn More{" "}
