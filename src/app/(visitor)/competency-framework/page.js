@@ -1,6 +1,6 @@
 import Image from "next/image";
 import styles from "@/app/page.module.css";
-import cvf2024 from "@/app/data/cvf2024.json";
+import cvf2024 from "@/data/cvf2024.json";
 
 export default function Page() {
   return (
