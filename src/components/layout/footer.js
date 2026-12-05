@@ -1,4 +1,6 @@
 // components/Footer.tsx
+import { Suspense } from "react";
+import CurrentYear from "@/utils/current-year";
 import Link from "next/link";
 
 export default function Footer() {
@@ -8,8 +10,11 @@ export default function Footer() {
         <div>
           {/* Brand / Copyright */}
           <p>
-            &copy; {new Date().getFullYear()} Your Brand Name. All rights
-            reserved.
+            &copy;{" "}
+            <Suspense fallback="">
+              <CurrentYear />{" "}
+            </Suspense>
+            Your Brand Name. All rights reserved.
           </p>
 
           {/* Navigation Links */}
